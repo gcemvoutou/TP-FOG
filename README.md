@@ -5,10 +5,7 @@
 ![Debian](https://img.shields.io/badge/Debian-13-A81D33?logo=debian&logoColor=white)
 ![Windows Server](https://img.shields.io/badge/Windows%20Server-2022-0078D6?logo=windows&logoColor=white)
 ![FOG Project](https://img.shields.io/badge/FOG%20Project-1.6.0--RC--20-1F6FB2)
-![FOG Agent](https://img.shields.io/badge/FOG%20Agent-0.1.48-1F6FB2)
 ![Clonezilla](https://img.shields.io/badge/Clonezilla-3.3.5--3-F7941D)
-![Kea DHCP](https://img.shields.io/badge/Kea%20DHCP-FOG-4B8BBE)
-![7-Zip](https://img.shields.io/badge/7--Zip-26.06-000000)
 
 ## Présentation du projet
 
